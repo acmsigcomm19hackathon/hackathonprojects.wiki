@@ -1,47 +1,34 @@
-List of proposed Hackathon challenges
+# List of proposed Hackathon challenges
 
-# 
+## User Space TCP
 
-Mininet
-Mininet contributed a number of very interesting challenges:
+### Problem-1 (Easy)
 
-Enhancements to Mininet
-Applications on Mininet
-Applications on ONOS
-GNS3
+### Problem-2 (Advanced)
 
-Network simulator/emulator in Cloud based on Containers
-GNS3 WebUI development
-Extending GNS3
-Nokia
+### Problem-3 (Hard)
 
-Extendable object recognition system
-Information spread in social network
-Crowd mobility
 
-MobileInsight
-Project 1 (easy): Collect L1/L2 cellular network information
+## Horovod
 
-Project 2 (easy): Visualize L1/L2 analytics
+### Problem-1 (Easy)
 
-Project 3 (advanced): Extract L1/L2 network latency
+### Problem-2 (Advanced)
 
-M-Lab
+### Problem-3 (Hard)
 
-Project 1 (easy): ASN Annotation
-Project 2 (medium/advanced): SignalSearcher
-Project 3 (advanced): Paris Traceroute Data Analysis
-Project 4 (medium) -- NDTjs Mock Testing Environment
-Project 5 (medium) -- Extend the M-Lab Viz Platform
-Project 6 (easy) -- Browser Extension
-INSPIRE Group
-Selection of similar Vantage Points
+## MobileInsight
 
-UC Louvain
-IPv6 Segment Routing
+### Problem-1 (Easy)
 
-University Politehnica of Bucharest
-SOCKS version 6
+### Problem-2 (Advanced)
 
-Hongik University, South Korea
-NEC: An Open Source Framework for Name Data Networking (NDN), Edge Computing, and Cloud Computing
+### Problem-3 (Hard)
+
+## Lingbo
+
+### Problem-1 (Easy)
+
+### Problem-2 (Advanced)
+
+### Problem-3 (Hard)
