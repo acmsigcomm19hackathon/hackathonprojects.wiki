@@ -9,6 +9,7 @@ MobileInsight (short for MI, hereafter) is an on-phone tool to gain open access 
 MI is suitable to any student, developer and researcher in networking. Participants are required to have
 1. Basic networking background (TCP/IP network stack, L1/L2, control-/data-plane, throughput, RTT, packet loss)
 2. Python programming (core and sample codes in Python)
+
 Participants are encouraged to have the following skills or experience
 * Linux or Mac OS x (all-in-one VM in Linux) and shell commands
 * Basic cellular network knowledge in mobility support (handover)
