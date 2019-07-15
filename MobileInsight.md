@@ -18,9 +18,11 @@ Participants are encouraged to have the following skills or experience
 ### Hackathon Projects
 Our Hackathon challenge is to understand mobility support over LTE. It consists of three progressive projects which can be chosen by every participant based on their interests.
 #### Problem-1 (Easy): Collect and extract LTE mobility support information
-We will use MI to collect RRC-layer messages and extract cellular network mobility support related information including handover behaviors, mobility configurations, measurement reports etc.
-#### Problem-2 (Advanced): Tracking and visualize mobility support
+We will use MI to collect RRC-layer messages and extract cellular network mobility support related information including handover behaviors, mobility configurations, measurement reports etc, and MAC-layer information including radio signal measurement for serving and neighboring cells.
+#### Problem-2 (Advanced): Tracking and visualize mobility support related behaviors
+We will analyze the information collected in problem 1 and visualize them on desktop. We will monitor measurement reports and mobility configuration changes overtime and link them to the handover behavior.  We will display our analyzed results which could potentially lead to handover prediction (optional).
 #### Problem-3 (Hard): Diagnose unexpected mobility behaviors
+We will try to identify unexpected handover behaviors (e.g., handover failure, ping-pong handover, poor radio connection, etc.) and find their cause (e.g., dynamic radio environment, unwise handover decision, improper mobility configurations, etc.).
 ***
 Note 1: MI supports two main use modes: (1) Mobile only: run it on phone only (data collection and online analytics), and (2) Mobile+desktop: run mobile app to collect data at runtime but upload data to the desktop for offline data analytics. Hackathon projects will run at mode 2 (mobile + desktop) while they are easily portable to mode 1 (mobile only).
 
