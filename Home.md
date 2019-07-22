@@ -9,7 +9,7 @@ Problem-2 (Advanced)
 Problem-3 (Hard)
 
 
-### Horovod
+### Distributed Deep Learning
 
 Problem-1 (Easy)
 
