@@ -39,7 +39,7 @@ traces.
 
 5. Lua examples [https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html](https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html)
 
-6. Example traces of WI-FI handoff [handoff example1](https://lte-test.oss-cn-hangzhou.aliyuncs.com/lingbo/example1.pcap), [handoff example2](https://lte-test.oss-cn-hangzhou.aliyuncs.com/lingbo/example2.pcap)
+6. Example traces of WI-FI handoff [handoff example1](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example1.pcap), [handoff example2](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example2.pcap)
 
 ### Contact us
 
