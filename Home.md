@@ -27,8 +27,7 @@ Problem-3 (Hard)
 
 ### Lingbo
 
-Problem-1 (Easy)
+[Problem-1 (Easy): Collect WI-FI trace](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
 
-Problem-2 (Advanced)
+[Problem-2 (Advanced): Analyze WI-FI trace](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
 
-Problem-3 (Hard)
