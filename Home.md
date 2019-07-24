@@ -1,6 +1,6 @@
 # Hackathon at ACM SIGCOMM 2019
 
-### LUNA (User Space TCP)
+### RPC
 
 Problem-1 (Easy)
 
