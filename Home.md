@@ -24,15 +24,13 @@
 
 ### RDMA (From Fudan University)
 
-Project 1(EASY): Collect L1/L2 RoCE network information.
+Problem-1 (Easy): Collect L1/L2 RoCE network information.
 
-Project 2(ADVANCED): RDMA-Enabled Traffic Generator for RDMA network experiments.
+Problem-2 (Advanced): RDMA-Enabled Traffic Generator for RDMA network experiments.
 
-Project 3(HERD): RDMA Packet based Sketch algorithm for Measurement.
+Problem-3 (Hard): RDMA Packet based Sketch algorithm for Measurement.
 
-Project 4(MEDIUM): Visualize the RDMA network analytics.
-
-### RPC Latency Benchmarking (From Alibaba)
+### RPC Latency Benchmarking (TBD)
 
 Problem-1 (Easy)
 
