@@ -1,6 +1,6 @@
 # Hackathon at ACM SIGCOMM 2019
 
-### RPC (AliCloud)
+### RPC (From AliCloud)
 
 [Problem-1 (Easy): A RPC workload generator](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/gRPC)
 
