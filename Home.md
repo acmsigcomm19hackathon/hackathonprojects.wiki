@@ -2,13 +2,13 @@
 
 ### RPC (From AliCloud)
 
-[Problem-1 (Easy): A RPC workload generator](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/gRPC)
+[Problem-1 (Easy): A RPC workload generator](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/RPC)
 
-[Problem-2 (Advanced):RPC latency profiling](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/gRPC)
+[Problem-2 (Advanced):RPC latency profiling](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/RPC)
 
-[Problem-3 (Hard): Diagnosis of long tail latency](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/gRPC)
+[Problem-3 (Hard): Diagnosis of long tail latency](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/RPC)
 
-[Problem-4 (Bonus): Low CPU and memory overhead](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/gRPC)
+[Problem-4 (Bonus): Low CPU and memory overhead](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/RPC)
 
 ### Distributed Deep Learning (From ByteDance Inc.)
 
