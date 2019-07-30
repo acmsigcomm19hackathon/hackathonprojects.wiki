@@ -30,7 +30,9 @@
 
 [Problem-1 (Easy): Collect WI-FI trace](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
 
-[Problem-2 (Advanced): Analyze WI-FI trace](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
+[Problem-2 (Advanced): Analyze WI-FI power save mode](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
+
+[Problem-3 (Hard): Analyze WI-FI handoff](https://github.com/acmsigcomm19hackathon/hackathonprojects/wiki/lingbo)
 
 ### RDMA (From Fudan University)
 

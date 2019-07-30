@@ -15,6 +15,12 @@ Sort and merge the captured frames into one pcap file according to their timesta
 
 #### Problem-2 (Advanced):
 
+Collect traces with your script in Problem-1. Write a Wireshark plugin
+in Lua to identify WI-FI power management frames. Compute how much time
+each power save mode takes.
+
+#### Problem-3 (Hard):
+
 Walk around the venue to collect traces with your script in Problem-1. Write a Wireshark plugin 
 in Lua to identify WI-FI handoff procedures. Decompose and analyze handoff time consumptions.
 In case it is difficult to trigger handoff on the hackathon day, we will provide a few backup
