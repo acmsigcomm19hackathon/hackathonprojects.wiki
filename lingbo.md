@@ -49,6 +49,10 @@ traces.
 
 7. Analyzing wlan with wireshark [page22-page36](https://sharkfestus.wireshark.org/sharkfest.09/BU5_Leutert_Analyzing%20WLANs%20with%20Wireshark%20&%20AirPcap.pdf)
 
+8. Power-save mode [https://alethea.in/legacy-power-save-mode/](https://alethea.in/legacy-power-save-mode/)
+
+9. WI-FI handoff [https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/](https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/)
+
 ### Contact us
 
 Dr. Xin Wu will participate and help all the hackers who are interested in WI-FI and Lingbo-box.
