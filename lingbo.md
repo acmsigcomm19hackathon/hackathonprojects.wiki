@@ -35,7 +35,7 @@ traces.
 
 ### Useful References
 
-1. WI-FI channels [https://en.wikipedia.org/wiki/List_of_WLAN_channels](https://en.wikipedia.org/wiki/List_of_WLAN_channels)
+1. WI-FI channels [https://pixelprivacy.com/resources/best-wi-fi-channel/](https://pixelprivacy.com/resources/best-wi-fi-channel/)
 
 2. How to capture WLAN frames [https://wiki.wireshark.org/CaptureSetup/WLAN](https://wiki.wireshark.org/CaptureSetup/WLAN)
 
