@@ -39,19 +39,23 @@ traces.
 
 2. How to capture WLAN frames [https://wiki.wireshark.org/CaptureSetup/WLAN](https://wiki.wireshark.org/CaptureSetup/WLAN)
 
-3. tshark examples [http://hmml.github.io/tshark/](http://hmml.github.io/tshark/) 
+3. Monitor mode [https://behindthesciences.com/cyber-security-hacks/how-to-enable-monitor-mode-in-raspberry-pi-3](https://behindthesciences.com/cyber-security-hacks/how-to-enable-monitor-mode-in-raspberry-pi-3)
 
-4. Lua in Wireshark [https://wiki.wireshark.org/Lua](https://wiki.wireshark.org/Lua)
+4. tshark examples [http://hmml.github.io/tshark/](http://hmml.github.io/tshark/) 
 
-5. Lua examples [https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html](https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html)
+5. Lua in Wireshark [https://wiki.wireshark.org/Lua](https://wiki.wireshark.org/Lua)
 
-6. Example traces of WI-FI handoff [handoff example1](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example1.pcap), [handoff example2](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example2.pcap)
+6. Lua examples [https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html](https://www.wireshark.org/docs/wsdg_html_chunked/wsluarm.html)
 
-7. Analyzing wlan with wireshark [page22-page36](https://sharkfestus.wireshark.org/sharkfest.09/BU5_Leutert_Analyzing%20WLANs%20with%20Wireshark%20&%20AirPcap.pdf)
+7. Example traces of WI-FI handoff [handoff example1](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example1.pcap), [handoff example2](https://lingbo.oss-cn-hangzhou.aliyuncs.com/example2.pcap)
 
-8. Power-save mode [https://alethea.in/legacy-power-save-mode/](https://alethea.in/legacy-power-save-mode/)
+8. Analyzing wlan with wireshark [page22-page36](https://sharkfestus.wireshark.org/sharkfest.09/BU5_Leutert_Analyzing%20WLANs%20with%20Wireshark%20&%20AirPcap.pdf)
 
-9. WI-FI handoff [https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/](https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/)
+9. Power-save mode [https://alethea.in/legacy-power-save-mode/](https://alethea.in/legacy-power-save-mode/)
+
+10. WI-FI handoff [https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/](https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/)
+
+11. Slides [https://lingbo.oss-cn-hangzhou.aliyuncs.com/slides](https://lingbo.oss-cn-hangzhou.aliyuncs.com/slides)
 
 ### Contact us
 
