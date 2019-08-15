@@ -55,7 +55,7 @@ traces.
 
 10. WI-FI handoff [https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/](https://mrncciew.com/2014/09/02/cwsp-802-11-roaming-basics/)
 
-11. Slides [https://lingbo.oss-cn-hangzhou.aliyuncs.com/slides](https://lingbo.oss-cn-hangzhou.aliyuncs.com/slides)
+11. Slides [https://lingbo.oss-cn-hangzhou.aliyuncs.com/lingbo.pptx](https://lingbo.oss-cn-hangzhou.aliyuncs.com/lingbo.pptx)
 
 ### Contact us
 
