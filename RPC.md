@@ -15,6 +15,6 @@ gRPC (https://github.com/grpc) is a modern open source high performance RPC fram
 
 **Problem-3 (Hard):** Extend the monitoring module with a diagnosis function which reports the reasons of long tail latency (if any). For instance, it should identify the components in tail latencies and quantify their fractions in the overall latency. The components can be (1) congestion or packet loss inside network; (2) packet buffering or loss on host NIC; (3) packet buffering or loss in software stack; (4) delay caused by OS scheduling; (5) delay by IO and so forth. 
 
-**Problem-4 (Bonus):** Making the CPU and memory overhead as low as possible. 
+**Problem-4 (Bonus):** Making the CPU and memory overhead as low as possible. CPU < 5% core
 
 ## Mentor: Lingjun Zhu (AliCloud) <lingjun.zlj@alibaba-inc.com> 
